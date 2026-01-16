@@ -1,0 +1,6 @@
+feedparser==6.0.10
+requests==2.31.0
+supabase==2.3.0
+huggingface-hub==0.20.0
+urllib3==2.1.0
+pandas==2.2.0
